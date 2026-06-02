@@ -37,6 +37,8 @@ src/
 
 ## ⚙️ Installation & Setup
 
+run
+
 Clone the repository:
 
 ```bash
